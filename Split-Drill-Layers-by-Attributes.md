@@ -7,3 +7,5 @@ In the first part of the script the objects are sorted in plated, unplated, via 
 All objects with the correct attribute are moved to the new layers, the script checks also the name for existing layers.
 
 This script is a perfect startup worker to change all datasets by opening them.
+
+![Overview Split Drill Script](http://www.easylogix.de/download/scripting/splitDrillOverview.JPG)
