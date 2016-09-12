@@ -8,4 +8,4 @@ It's a great tool to get an overview of the current project.
 
 Here is a GIF for example how the script works:
 
-![Create Overview Image](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Tutorial-Gifs/Main-Folder/CalculateJobBounds.gif)
+![Create Overview Image](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Tutorial-Gifs/Main-Folder/CreateOverviewImage.gif)
