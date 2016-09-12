@@ -5,4 +5,6 @@ The Source code is avalible here:
 
 First the script checks if a bound is given, if not it checks the elements and return the bounds.
 
+Here is a GIF for example how the script works:
+
 ![Overview Calculate Job Bounds](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Tutorial-Gifs/Main-Folder/CalculateJobBounds.gif)
