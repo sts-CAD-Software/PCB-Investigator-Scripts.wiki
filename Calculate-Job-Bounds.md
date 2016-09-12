@@ -1,5 +1,5 @@
 In this script, first we check all given elements and after that the script calculates the bounds.
-The Source code is avalible here:
+The Source code is available here:
 
 [Script Code](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Main-Folder/Calculate%20Job%20Bounds.cs)
 
