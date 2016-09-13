@@ -5,4 +5,4 @@ The Source code is available here:
 
 Here is a GIF for example how the script works:
 
-![AddNewLayer](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Tutorial-Gifs/Editing/AddNewLayer.gif)
+![AddNewLayer](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Tutorial-Gifs/Editing/AddNewLayer.gif | height = 100px)
