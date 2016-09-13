@@ -1,4 +1,4 @@
-This script chekcs the bounds of the current design.
+This script checks the bounds of the current design.
 The Source code is available here:
 
 [Script Code](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Reports/CheckJobBounds.cs)
