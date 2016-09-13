@@ -1,4 +1,4 @@
-Welcome to the PCB-Investigator-Scripts wiki! 
+Welcome to the PCB-Investigator-Scripts - WIKI! 
 
 ![PCB-Investigator](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Tutorial-Gifs/Current/PCBIPic.jpeg)
 
