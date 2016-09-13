@@ -1,4 +1,4 @@
-![PCB-Investigator](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Tutorial-Gifs/Current/PCBIPic.jpg)
+![PCB-Investigator](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/blob/master/Tutorial-Gifs/Current/PCBIPic.jpeg)
 
 Welcome to the PCB-Investigator-Scripts wiki! 
 
