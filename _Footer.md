@@ -1,0 +1,1 @@
+For more information visit user full SDK documentation: http://www.pcb-investigator.com/en/sdk-participate
