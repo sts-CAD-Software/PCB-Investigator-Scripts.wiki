@@ -11,4 +11,4 @@ All objects with the correct attribute are moved to the new layers, the script c
 This script is a perfect startup worker to change all datasets by opening them.
 Here is a example screenshot to show what is the result in layerlist:
 
-![Overview Split Drill Script](http://www.easylogix.de/download/scripting/splitDrillOverview.JPG)
+![Overview Split Drill Script](https://github.com/sts-CAD-Software/PCB-Investigator-Scripts/tree/master/Tutorial-Gifs/Editing/splitDrillOverview.JPG)
